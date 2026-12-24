@@ -46,7 +46,8 @@ packages/
 
 Fase actual: documentación y evidencia. El flujo de trabajo definido es:
 
-1. Recolectar evidencia (PDF/imágenes WinDev, proyecto original, esquema de BD).
+0. Primer chat: la IA (según `AGENTS.md` y `Primeros comandos a la IA.md`) lee la documentación, revisa `Pantallas/` (exportación WinDev en PDF/TXT), pregunta los datos de conexión a la BD si faltan (motor, `ip_servidor`, base de datos, `login`, `contraseña`) e inicia la Fase 0.
+1. Recolectar evidencia (documentación WinDev exportada en PDF/TXT en `Pantallas/`, capturas de apoyo y esquema de BD). El proyecto WinDev original es opcional.
 2. Inventario y matriz de paridad (`docs/inventario.md`, `docs/paridad.md`).
 3. Extraer y limpiar PDFs en `docs/windev-export/`.
 4. Analizar ventanas, controles, eventos, procedimientos y consultas.
@@ -55,7 +56,7 @@ Fase actual: documentación y evidencia. El flujo de trabajo definido es:
 7. Validar paridad funcional y ejecutar verificaciones técnicas.
 8. Actualizar `paridad.md`, `SISTEMA.md` y `CAMBIOS.md`.
 
-El detalle completo está en `README.md` y en `guia-traduccion-windev-a-web.md`.
+El detalle completo está en `README.md`, `Primeros comandos a la IA.md` y `guia-traduccion-windev-a-web.md`.
 
 ## Base de datos
 
@@ -67,7 +68,7 @@ No hay endpoints implementados en esta fase. Los contratos se definirán por pan
 
 ## Variables de entorno
 
-No hay variables de entorno definidas todavía. Cuando exista código se creará `.env.example` con solo nombres y descripciones (nunca valores reales ni secretos).
+No hay variables de entorno definidas todavía. `.env` está ignorado por Git y se usará para credenciales operativas de la base de datos; cuando exista código se creará `.env.example` con solo nombres y descripciones (nunca valores reales ni secretos). Datos de BD requeridos al inicio: motor, `ip_servidor`, nombre de la base de datos, `login` y `contraseña`.
 
 ## Comandos
 

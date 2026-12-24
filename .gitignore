@@ -1,4 +1,7 @@
-.commandcode/ 
-.DS_Store 
-Thumbs.db 
+.commandcode/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
 *.log

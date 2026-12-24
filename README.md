@@ -12,16 +12,25 @@ Repositorio base para migrar una aplicación WinDev a una aplicación web manten
 
 - `guia-traduccion-windev-a-web.md`: guía detallada de extracción de PDFs y traducción a web.
 - `tablas-reutilizables.md`: estándar obligatorio para tablas/listados.
-- `Primeros comandos a la IA.md`: prompts iniciales para arrancar el análisis.
+- `Primeros comandos a la IA.md`: prompt inicial y datos que la IA debe pedir al abrir el primer chat.
 - `AGENTS.md`: reglas operativas, de calidad, versiones y documentación.
-- `Pantallas/`: colocar aquí los PDF/imagenes exportados desde WinDev (fuente original).
+- `Pantallas/`: colocar aquí la documentación exportada desde WinDev en PDF o TXT (fuente principal).
+
+## Inicio rápido (primer chat de IA)
+
+1. Exportar desde WinDev la documentación de las pantallas (PDF o TXT) y colocarla en `Pantallas/`.
+2. Abrir el chat de la IA en este repositorio y pegar el prompt de `Primeros comandos a la IA.md`.
+3. La IA lee la guía y el estándar, revisa `Pantallas/` y pregunta los datos de acceso a la base de datos:
+   motor, `ip_servidor`, nombre de la base de datos, `login` y `contraseña`.
+4. Con esos datos inicia la Fase 0 (inventario, matriz de paridad, evidencia y plan de migración).
+5. Luego se migra pantalla por pantalla con especificación, implementación y validación.
 
 ## Prerrequisitos
 
-- Acceso al proyecto WinDev original (ventanas, procedimientos, consultas, reportes).
-- Exportación de pantallas desde WinDev en PDF (documentación del IDE, no solo capturas).
-- Esquema/diccionario de base de datos o dump de una copia de solo lectura.
-- Credenciales/configuración solo como referencia operativa (nunca subir secretos al repo).
+- Documentación exportada desde WinDev a PDF (o TXT) — es la fuente principal de evidencia.
+- Opcional: capturas de pantalla como apoyo visual y proyecto WinDev original (`.wdw`, `.wdg`, `.WDR`) si está disponible.
+- Datos de conexión a la base de datos: motor, `ip_servidor`, nombre de la base de datos, `login` y `contraseña`.
+- Credenciales/configuración solo como referencia operativa: nunca subir secretos al repo (usar `.env`, fuera de Git).
 - Node.js LTS estable y gestor de paquetes del proyecto (cuando exista el código web).
 - Git.
 
@@ -55,8 +64,14 @@ Regla: `Pantallas/` y `docs/windev-export/` son evidencia; `docs/specs/` es espe
 
 ### 1. Levantar evidencia (Fase 0)
 
-1. Copiar a `Pantallas/` los PDF exportados por WinDev y las capturas de apoyo.
-2. Reunir referencias del proyecto original (`.wdw`, `.wdg`, `.WDR`, consultas, reportes) y el esquema de BD.
+1. Copiar a `Pantallas/` la documentación exportada desde WinDev en PDF o TXT. Si existen capturas de apoyo, copiarlas también.
+   - No es obligatorio tener el proyecto WinDev original (`.wdw`, `.wdg`, `.WDR`); si está disponible, sirve como referencia adicional.
+2. Pedir/confirmar los datos de conexión a la base de datos (necesarios para adaptar consultas y validar el esquema):
+   - motor de base de datos;
+   - `ip_servidor`;
+   - nombre de la base de datos;
+   - `login`;
+   - `contraseña` (solo para uso operativo; nunca escribirla en el repo, usar `.env`).
 3. Crear `docs/inventario.md` con:
    - plataforma original (WinDev, runtime, BD);
    - cantidad de ventanas, procedimientos globales, reportes, consultas y plantillas;

@@ -3,6 +3,22 @@ Este archivo define las reglas operativas, técnicas, arquitectónicas, de depen
 
 Estas instrucciones son obligatorias para cualquier agente de desarrollo que trabaje sobre este repositorio.
 
+## 0. ARRANQUE EN PRIMER CHAT (MIGRACIÓN WINDEV → WEB)
+
+Al iniciar una conversación en este repositorio por primera vez:
+
+1. Leer `README.md`, `guia-traduccion-windev-a-web.md`, `tablas-reutilizables.md`, `SISTEMA.md` y `Primeros comandos a la IA.md`.
+2. Revisar la evidencia disponible en `Pantallas/` (documentación exportada de WinDev en PDF o TXT).
+3. Si el usuario no ha indicado los datos de acceso a la base de datos, preguntar antes de continuar:
+   - motor de base de datos;
+   - `ip_servidor`;
+   - nombre de la base de datos;
+   - `login`;
+   - `contraseña`.
+4. Nunca escribir credenciales reales en el repositorio. Usar `.env` (ignorado por Git) y documentar solo nombres en `.env.example`.
+5. Iniciar la Fase 0: crear `docs/inventario.md`, `docs/paridad.md`, `docs/fase-0-evidencia.md` y `docs/windev-export/`.
+6. Presentar el plan de migración por pantallas (orden, prioridad y dependencias) antes de implementar código.
+
 # 1. PROTOCOLO DE OPERACIÓN
 
 ## 1.1 Análisis antes de ejecutar
