@@ -1,4 +1,6 @@
-# Migración de WinDev a Web · Migrating WinDev to Web · Migration de WinDev vers le Web
+# Migración de WinDev a Web
+# Migrating WinDev to Web
+# Migration de WinDev vers le Web
 
 [Español](#español) | [English](#english) | [Français](#français)
 
