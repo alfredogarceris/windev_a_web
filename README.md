@@ -2,14 +2,18 @@
 
 Repositorio base para migrar una aplicación WinDev a una aplicación web manteniendo paridad funcional 1:1. Contiene la guía operativa, el estándar de tablas y las reglas de trabajo del proyecto.
 
+## Descripción en otros idiomas
+
+- **English:** Base repository for migrating a WinDev application to a web application while preserving 1:1 functional parity. It contains the operating guide, the table standard and the project working rules.
+- **Français :** Dépôt de base pour migrer une application WinDev vers une application web en conservant une parité fonctionnelle 1:1. Il contient le guide opérationnel, le standard des tableaux et les règles de travail du projet.
+
 ## Contenido del repositorio
 
 - `guia-traduccion-windev-a-web.md`: guía detallada de extracción de PDFs y traducción a web.
 - `tablas-reutilizables.md`: estándar obligatorio para tablas/listados.
 - `Primeros comandos a la IA.md`: prompt inicial y datos que la IA debe pedir al abrir el primer chat.
 - `AGENTS.md`: reglas operativas, de calidad, versiones y documentación.
-- `SISTEMA.md`: estado actual del sistema.
-- `CAMBIOS.md`: registro de cambios.
+- `SISTEMA.md` y `CAMBIOS.md`: documentos locales de seguimiento (no se suben al repositorio).
 - `Pantallas/`: colocar aquí la documentación exportada desde WinDev en PDF o TXT (fuente principal).
 
 ## Inicio rápido (primer chat de IA)
