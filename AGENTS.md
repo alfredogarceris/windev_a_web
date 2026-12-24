@@ -18,6 +18,7 @@ Al iniciar una conversación en este repositorio por primera vez:
 4. Nunca escribir credenciales reales en el repositorio. Usar `.env` (ignorado por Git) y documentar solo nombres en `.env.example`.
 5. Con base en la guía y la evidencia, elaborar su propio plan de migración y presentarlo antes de implementar código. El plan no está predefinido en el repositorio: cada IA lo genera.
 6. Ejecutar el plan siguiendo la guía y el estándar de `tablas-reutilizables.md`.
+7. No subir `SISTEMA.md` ni `CAMBIOS.md` al repositorio Git: mantenerlos solo en local e ignorados por Git (ver `.gitignore`).
 
 # 1. PROTOCOLO DE OPERACIÓN
 
