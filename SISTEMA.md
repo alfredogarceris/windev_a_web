@@ -44,19 +44,11 @@ packages/
 
 ## Arquitectura, módulos y flujos
 
-Fase actual: documentación y evidencia. El flujo de trabajo definido es:
+Fase actual: documentación y evidencia. No hay un plan de migración predefinido en el repositorio: cada IA elabora el suyo a partir de `guia-traduccion-windev-a-web.md` y de la evidencia disponible en `Pantallas/` (PDF/TXT).
 
-0. Primer chat: la IA (según `AGENTS.md` y `Primeros comandos a la IA.md`) lee la documentación, revisa `Pantallas/` (exportación WinDev en PDF/TXT), pregunta los datos de conexión a la BD si faltan (motor, `ip_servidor`, base de datos, `login`, `contraseña`) y elabora su propio plan de migración a partir de la guía (no hay un plan predefinido).
-1. Recolectar evidencia (documentación WinDev exportada en PDF/TXT en `Pantallas/`, capturas de apoyo y esquema de BD). El proyecto WinDev original es opcional.
-2. Inventario y matriz de paridad (`docs/inventario.md`, `docs/paridad.md`).
-3. Extraer y limpiar PDFs en `docs/windev-export/`.
-4. Analizar ventanas, controles, eventos, procedimientos y consultas.
-5. Escribir especificación por pantalla en `docs/specs/`.
-6. Implementar backend y frontend con tipos compartidos y validación en el borde.
-7. Validar paridad funcional y ejecutar verificaciones técnicas.
-8. Actualizar `paridad.md`, `SISTEMA.md` y `CAMBIOS.md`.
+Flujo de arranque (primer chat, según `AGENTS.md` y `Primeros comandos a la IA.md`): la IA lee la documentación, revisa `Pantallas/`, pregunta los datos de conexión a la BD si faltan (motor, `ip_servidor`, nombre de la base de datos, `login` y `contraseña`) y genera su plan de migración.
 
-El detalle completo está en `README.md`, `Primeros comandos a la IA.md` y `guia-traduccion-windev-a-web.md`.
+El detalle metodológico está en `README.md`, `Primeros comandos a la IA.md` y `guia-traduccion-windev-a-web.md`.
 
 ## Base de datos
 
