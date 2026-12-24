@@ -46,7 +46,7 @@ packages/
 
 Fase actual: documentación y evidencia. El flujo de trabajo definido es:
 
-0. Primer chat: la IA (según `AGENTS.md` y `Primeros comandos a la IA.md`) lee la documentación, revisa `Pantallas/` (exportación WinDev en PDF/TXT), pregunta los datos de conexión a la BD si faltan (motor, `ip_servidor`, base de datos, `login`, `contraseña`) e inicia la Fase 0.
+0. Primer chat: la IA (según `AGENTS.md` y `Primeros comandos a la IA.md`) lee la documentación, revisa `Pantallas/` (exportación WinDev en PDF/TXT), pregunta los datos de conexión a la BD si faltan (motor, `ip_servidor`, base de datos, `login`, `contraseña`) y elabora su propio plan de migración a partir de la guía (no hay un plan predefinido).
 1. Recolectar evidencia (documentación WinDev exportada en PDF/TXT en `Pantallas/`, capturas de apoyo y esquema de BD). El proyecto WinDev original es opcional.
 2. Inventario y matriz de paridad (`docs/inventario.md`, `docs/paridad.md`).
 3. Extraer y limpiar PDFs en `docs/windev-export/`.

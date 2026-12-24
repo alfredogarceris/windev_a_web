@@ -22,8 +22,8 @@ Repositorio base para migrar una aplicación WinDev a una aplicación web manten
 2. Abrir el chat de la IA en este repositorio y pegar el prompt de `Primeros comandos a la IA.md`.
 3. La IA lee la guía y el estándar, revisa `Pantallas/` y pregunta los datos de acceso a la base de datos:
    motor, `ip_servidor`, nombre de la base de datos, `login` y `contraseña`.
-4. Con esos datos inicia la Fase 0 (inventario, matriz de paridad, evidencia y plan de migración).
-5. Luego se migra pantalla por pantalla con especificación, implementación y validación.
+4. Con esos datos, la IA analiza la evidencia y elabora su propio plan de migración (no hay un plan fijo en el repositorio; cada IA lo genera a partir de la guía).
+5. Luego ejecuta el plan y se migra pantalla por pantalla con especificación, implementación y validación.
 
 ## Prerrequisitos
 

@@ -16,8 +16,8 @@ Al iniciar una conversación en este repositorio por primera vez:
    - `login`;
    - `contraseña`.
 4. Nunca escribir credenciales reales en el repositorio. Usar `.env` (ignorado por Git) y documentar solo nombres en `.env.example`.
-5. Iniciar la Fase 0: crear `docs/inventario.md`, `docs/paridad.md`, `docs/fase-0-evidencia.md` y `docs/windev-export/`.
-6. Presentar el plan de migración por pantallas (orden, prioridad y dependencias) antes de implementar código.
+5. Con base en la guía y la evidencia, elaborar su propio plan de migración y presentarlo antes de implementar código. El plan no está predefinido en el repositorio: cada IA lo genera.
+6. Ejecutar el plan siguiendo la guía y el estándar de `tablas-reutilizables.md`.
 
 # 1. PROTOCOLO DE OPERACIÓN
 
